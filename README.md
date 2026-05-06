@@ -1,1 +1,2 @@
-# La-expedici-n-de-1749-y-la-protesta-de-Espa-a-
+# La-expedición-de-1749-y-la-protesta-de-España-
+En España ya consideraban las expediciones dentro de sus posesiones, lo cual dio lugar a una explicación de Inglaterra, reconociendo con ello la soberanía española. Una nueva tentativa de Inglaterra con lord Byron se produce en 1764 y encuentra a las islas con pobladores franceses instalados en una de ellas. Haciendo caso omiso de ello, la expedición británica se establece en la otra de las islas grandes del archipiélago y funda Puerto Egmont (1764). Al año siguiente, España expulsa a los ingleses del lugar y negocia amistosamente al retiro de Francia, quedando en posesión absoluta de las Malvinas. 
